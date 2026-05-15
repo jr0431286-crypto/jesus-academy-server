@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+customtkinter
+websocket-client
